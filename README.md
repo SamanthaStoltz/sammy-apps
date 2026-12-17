@@ -2,17 +2,28 @@
 
 I’m Samantha Archer Stoltz, a biomedical researcher and software builder. I started building software because lab work kept teaching me the same lesson: doing the work is hard enough. The person who comes after you shouldn’t have to reconstruct how you did it.
 
+## Start here
+
+- **[SciOps](#sciops) · Research collaboration prototype.** I built a workspace for researchers to share progress while the work is still happening, without making every note visible to everyone. Available as a walkthrough; source is private.
+- **[ScAIQuest](https://scaiquest.samantha-a-stoltz.chatgpt.site/) · Live pilot.** Try a sample or submit a science question. I built this to learn what people outside academia want help investigating.
+
 **Browse:** [Research & Evidence](#research--evidence) · [Personal Systems](#personal-systems) · [Human-Centered Products](#human-centered-products) · [Teams & Operations](#teams--operations) · [Civic & Economic Design](#civic--economic-design) · [Education](#education) · [Creative](#creative)
 
 This is a public portfolio. Private source code, workspaces, and data are not included.
 
 ## Research & Evidence
 
-[SciOps](#sciops) · [ConScience](#conscience)
+[SciOps](#sciops) · [ScAIQuest](#scaiquest) · [ConScience](#conscience)
 
 ### SciOps
 
-**Research handoffs · Tested prototype.** A file called `run2_new` tells you almost nothing a year later. I built SciOps so a researcher can trace a result back to the right run, see what changed, and know who made the next decision. In a test with fictional lab records, a technician flagged a result, a reviewer recorded a decision, and the next person could follow the evidence. I also tested what happens when someone without permission tries to view or approve a record. I demonstrated the prototype at Kennedy Space Center. It’s not a production deployment for a lab.
+**Research collaboration · Tested prototype.** I once found someone else using a kit ordered for my grant and couldn't tell whether our work overlapped. I built SciOS, the original research dashboard behind SciOps, with Personal and Collaborators views so researchers could share progress without exposing their whole notebook.
+
+I tested a separate handoff demo with fictional records: a failed measurement couldn't be approved, a researcher could rerun it, and a teammate could still see both attempts after reloading. That's a prototype test, not evidence of production permissions or adoption in a lab.
+
+### ScAIQuest
+
+**Public question intake · Live pilot.** [Open ScAIQuest](https://scaiquest.samantha-a-stoltz.chatgpt.site/) to try a sample or leave a question without signing in. The pilot collects questions and optional contact details for follow-up. It doesn't automatically answer questions, match researchers, or fund studies.
 
 ### ConScience
 
